@@ -3,6 +3,10 @@
     box-sizing: border-box;
 }
 
+body{
+    background-color: #F4F4F4;
+}
+
 section{
     margin: 120px 0;
 }
@@ -10,6 +14,7 @@ section{
 main{
     margin: auto;
     max-width: 1200px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 /* header */
@@ -48,42 +53,35 @@ header{
 
 /* middle section */
 .middle_left{ 
-    width: 358px;
+   
     height: 796px;
     position: relative      ;
+
 }
 
-.middle-section-legacy > h1{
-    width: 198;
-    height: 29;
-    color: #ABABAB;
-    font-family: Arial, sans-serif;
-    font-size: 32px;
+.subtitle1{
+    font-size: 24px;
+    font-style: bold;
     font-weight: 700;
-    margin-left: 68px;
-    margin-bottom: 8px;
+    color:#ABABAB ;
 }
 
-.middle-section-legacy > p{
-    width: 358;
-    height: 118;
-    top: 39px;
+.subtitle2{
+     font-size: 48px;
+    font-style: bold;
     font-weight: 700;
-    font-style: Bold;
-    font-size: 48px;
-    margin-bottom: 80px;
-    font-family: Arial, sans-serif;
-    font-size: 20px;
-    color: gray;
-    margin-left: 68px;
-    margin-bottom: 25px;
+}
+.middle_section{
+    display: flex;
+    margin-bottom:240px ;
 }
 
 .middle_section_days {
     display: flex;
     flex-direction: column;
     position: relative;
-    gap: 70px;
+    gap: 45px;
+    margin-top: 80px;
 }
 
 .day-dash-d1 {
@@ -137,10 +135,186 @@ header{
 }
 
 .text_info p {
-    margin: 3px 0 0;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: gray;
+    margin: 5px 0 0;
+}
+.map{
+    width: 692px;
+    height: 845px;
+    position: relative;
+    left: 154px;
+}
+.flag1{
+    position:absolute;
+    width:46px;
+    height: 56px;
+    top:465px;
+    right: 10px;
+}
+.flag2{
+    position:absolute;
+    width:46px;
+    height: 56px;
+    top:300px;
+    right:93px;
+}
+.flag3{
+    position: absolute;
+    width: 35px;
+    height: 56px;
+    top: 451px;
+    left: 85px;
+}
+.flag-text3{
+    position: absolute;
+    font-weight: 800;
+    font-size: 8px;
+    top:5px;
+    right:5px;
+}
+.flag4{
+    position: absolute;
+    width: 35px;
+    height: 56px;
+    top: 461px;
+    left: 55px;
 }
 
-.price-head{
-    margin-bottom: 80px;
+.flag5{
+    position: absolute;
+    width: 35;
+    height: 56;
+    top: 182px;
+    left: 116px;
 }
- 
+.PRICING{ 
+    margin-bottom: 80px ;
+}
+.texit{
+    text-align: center;
+    font-style: bold;
+    font-weight: 700;
+    color:#ABABAB ;
+}
+.tixet {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+.pack-info{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    margin-bottom: 240px;
+}
+.pack{
+    width: 285px;
+    height: 370px;
+    border-radius: 20px;
+    background-color: #FFFFFF;    
+}
+
+.pack:hover{
+    border: 2px solid #18BA51;
+}
+.con{
+    margin-left:40px;
+    margin-top:40px;
+}
+
+.texter{
+    margin-bottom: 22px;
+}
+
+.prize-info{
+    font-size:24px;
+    font-style: bold;
+    font-weight: 700;
+    margin-bottom: 28px;
+   
+}
+li{
+    font-size: 20px;
+    font-style: bold;
+    font-weight: 700;
+    color:#ABABAB ;
+    margin-bottom: 5px
+}
+.dollar{
+    display:flex;
+    justify-content: end;
+    font-size: 32px;
+    margin-right: 40px;
+}
+.black1{
+    background-color: black;
+    height:393px;
+    margin:auto;
+}
+.black2{
+    background-color:#101010 ;
+    height:228px;
+    margin:auto;
+}
+.order{
+    display: flex;
+    padding: 150px;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap:10px;
+}
+.q{
+    color:#fff;
+    font-size: 32px;
+    font-weight:700;
+    text-align: center;
+}
+.button{
+    text-align: center;
+    color:#fff;
+    width:130px;
+    height: 44px;
+    border-radius: 4px;
+    background-color:#18BA51 ;
+    padding: 10px;
+    font-weight: 700;
+}
+a{
+    text-decoration: none;
+}
+.button:hover{
+    border:3px solid white;
+}
+.foot{
+    padding:80px;
+    padding-left: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.social{
+    display: flex;
+    gap: 20px;
+}
+.app{
+    display: flex;
+    gap:10px;
+    background-color: #303030;
+    border-radius: 4px;
+    padding: 10px;
+}
+.app:hover{
+    border:3px solid #fff;
+}
+.name{
+    font-size:18px;
+    font-weight: 700;
+    color: #fff;
+}
+.pad{
+    display: flex;
+    gap:10px;
+}
